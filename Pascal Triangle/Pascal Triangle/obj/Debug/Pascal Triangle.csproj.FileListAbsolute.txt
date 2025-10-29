@@ -1,0 +1,19 @@
+c:\users\zachary\documents\visual studio 2015\Projects\Pascal Triangle\Pascal Triangle\bin\Debug\Pascal Triangle.exe.config
+c:\users\zachary\documents\visual studio 2015\Projects\Pascal Triangle\Pascal Triangle\bin\Debug\Pascal Triangle.exe
+c:\users\zachary\documents\visual studio 2015\Projects\Pascal Triangle\Pascal Triangle\bin\Debug\Pascal Triangle.pdb
+c:\users\zachary\documents\visual studio 2015\Projects\Pascal Triangle\Pascal Triangle\obj\Debug\Pascal Triangle.csprojResolveAssemblyReference.cache
+c:\users\zachary\documents\visual studio 2015\Projects\Pascal Triangle\Pascal Triangle\obj\Debug\Pascal_Triangle.Properties.Resources.resources
+c:\users\zachary\documents\visual studio 2015\Projects\Pascal Triangle\Pascal Triangle\obj\Debug\Pascal Triangle.csproj.GenerateResource.Cache
+c:\users\zachary\documents\visual studio 2015\Projects\Pascal Triangle\Pascal Triangle\obj\Debug\Pascal Triangle.exe
+c:\users\zachary\documents\visual studio 2015\Projects\Pascal Triangle\Pascal Triangle\obj\Debug\Pascal Triangle.pdb
+c:\users\zachary\documents\visual studio 2015\Projects\Pascal Triangle\Pascal Triangle\obj\Debug\Pascal_Triangle.Form1.resources
+C:\Users\zemc9\Documents\Visual Studio 2015\Projects\Pascal Triangle\Pascal Triangle\bin\Debug\Pascal Triangle.exe.config
+C:\Users\zemc9\Documents\Visual Studio 2015\Projects\Pascal Triangle\Pascal Triangle\bin\Debug\Pascal Triangle.exe
+C:\Users\zemc9\Documents\Visual Studio 2015\Projects\Pascal Triangle\Pascal Triangle\bin\Debug\Pascal Triangle.pdb
+C:\Users\zemc9\Documents\Visual Studio 2015\Projects\Pascal Triangle\Pascal Triangle\obj\Debug\Pascal Triangle.csproj.AssemblyReference.cache
+C:\Users\zemc9\Documents\Visual Studio 2015\Projects\Pascal Triangle\Pascal Triangle\obj\Debug\Pascal_Triangle.Form1.resources
+C:\Users\zemc9\Documents\Visual Studio 2015\Projects\Pascal Triangle\Pascal Triangle\obj\Debug\Pascal_Triangle.Properties.Resources.resources
+C:\Users\zemc9\Documents\Visual Studio 2015\Projects\Pascal Triangle\Pascal Triangle\obj\Debug\Pascal Triangle.csproj.GenerateResource.cache
+C:\Users\zemc9\Documents\Visual Studio 2015\Projects\Pascal Triangle\Pascal Triangle\obj\Debug\Pascal Triangle.csproj.CoreCompileInputs.cache
+C:\Users\zemc9\Documents\Visual Studio 2015\Projects\Pascal Triangle\Pascal Triangle\obj\Debug\Pascal Triangle.exe
+C:\Users\zemc9\Documents\Visual Studio 2015\Projects\Pascal Triangle\Pascal Triangle\obj\Debug\Pascal Triangle.pdb
